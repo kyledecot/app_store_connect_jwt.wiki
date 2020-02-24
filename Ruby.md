@@ -1,3 +1,26 @@
+## Encoding
+
+```ruby 
+require 'app_store_connect/jwt'
+
+puts AppStoreConnect::JWT.encode(
+  issuer_id: ENV["APP_STORE_CONNECT_ISSUER_ID"],
+  key_id: ENV["APP_STORE_CONNECT_KEY_ID"],
+  private_key_path: ENV["APP_STORE_CONNECT_PRIVATE_KEY_PATH"]
+)
+```
+
+## Decoding
+
+```ruby
+require 'app_store_connect/jwt'
+
+puts AppStoreConnect::JWT.decode(
+  token: token,
+  private_key_path: ENV["APP_STORE_CONNECT_PRIVATE_KEY_PATH"]
+)
+```
+
 ## Net::HTTP
 
 ```ruby
