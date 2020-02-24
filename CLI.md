@@ -1,5 +1,3 @@
-# CLI 
-
 ##  Encoding 
 
 ```sh
