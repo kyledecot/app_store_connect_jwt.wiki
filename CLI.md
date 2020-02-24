@@ -16,3 +16,10 @@ $ app-store-connect-jwt decode \
     --token="..." \
     --private-key-path=$APP_STORE_CONNECT_PRIVATE_KEY_PATH
 ```
+
+## cURL 
+
+```sh
+$ curl -H "Authorization: Bearer $(app-store-connect-jwt encode)" \
+    https://api.appstoreconnect.apple.com/v1/apps
+```
