@@ -10,18 +10,7 @@ puts AppStoreConnect::JWT.encode(
 )
 ```
 
-## Decoding
-
-```ruby
-require 'app_store_connect/jwt'
-
-puts AppStoreConnect::JWT.decode(
-  token: token,
-  private_key_path: ENV["APP_STORE_CONNECT_PRIVATE_KEY_PATH"]
-)
-```
-
-## Net::HTTP
+### Example w/ `Net::HTTP`
 
 ```ruby
 require 'app_store_connect/jwt'
@@ -43,3 +32,15 @@ end
 
 puts response.body
 ```
+
+## Decoding
+
+```ruby
+require 'app_store_connect/jwt'
+
+puts AppStoreConnect::JWT.decode(
+  token: token,
+  private_key_path: ENV["APP_STORE_CONNECT_PRIVATE_KEY_PATH"]
+)
+```
+
